@@ -10,7 +10,7 @@
   * The maximum amount of emeralds you can get.
   * Default: 2
   * Options: 1-64
-* xpDropped
+* `xpDropped`
   * Amount of eXP to drop.
   * Default: 1
   * Options: 0-100
